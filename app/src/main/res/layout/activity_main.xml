@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/dasbor_color"
     tools:context=".MainActivity">
 
     <ImageView
@@ -25,6 +26,8 @@
         android:layout_marginStart="20dp"
         android:layout_marginTop="48dp"
         android:text="My Qur'an"
+        android:textColor="@color/ares"
+        android:textStyle="bold"
         android:textSize="20sp"
         app:layout_constraintStart_toEndOf="@+id/imageView"
         app:layout_constraintTop_toTopOf="parent" />

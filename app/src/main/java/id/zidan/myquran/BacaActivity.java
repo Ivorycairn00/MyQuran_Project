@@ -24,7 +24,6 @@ public class BacaActivity extends AppCompatActivity {
         int halamanAwal = getIntent().getIntExtra("halaman", 1);
         viewPager.setCurrentItem(halamanAwal - 1, false);
 
-        int nomorJuz = getIntent().getIntExtra("nomorJuz", 1);
 
     }
 }
