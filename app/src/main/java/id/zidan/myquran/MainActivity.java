@@ -50,7 +50,6 @@ public class MainActivity extends AppCompatActivity {
                 Book juzTerpilih = listJuz.get(position);
                 Intent intent = new Intent(MainActivity.this, BacaActivity.class);
                 intent.putExtra("halaman", juzTerpilih.getHalaman());
-                intent.putExtra("nomorJuz", juzTerpilih.getNomorJuz());
                 startActivity(intent);
             }
         });
