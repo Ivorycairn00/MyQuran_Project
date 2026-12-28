@@ -16,19 +16,19 @@
         android:layout_marginTop="30dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:src="@drawable/dasboard"
+        android:src="@drawable/saca"
          />
 
     <TextView
         android:id="@+id/tvJudul"
         android:layout_width="144dp"
         android:layout_height="36dp"
-        android:layout_marginStart="20dp"
+        android:layout_marginStart="8dp"
         android:layout_marginTop="48dp"
         android:text="My Qur'an"
         android:textColor="@color/ares"
-        android:textStyle="bold"
         android:textSize="20sp"
+        android:textStyle="bold"
         app:layout_constraintStart_toEndOf="@+id/imageView"
         app:layout_constraintTop_toTopOf="parent" />
 
